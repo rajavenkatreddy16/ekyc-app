@@ -1,0 +1,23 @@
+:root{
+  --brand-color: #0d6efd;
+}
+html,body,#root{
+  height:100%;
+}
+body{
+  background:#f6f8fb;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.app-container{
+  max-width:900px;
+  margin:24px auto;
+  background:white;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.08);
+  padding:20px;
+}
+.step-label{font-size:0.9rem}
+.success-card{border-left:4px solid #198754}
+.failure-card{border-left:4px solid #dc3545}
+.camera-wrap{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview-img{max-width:100%;border-radius:8px;box-shadow:0 4px 12px rgba(15,23,42,0.06)}
