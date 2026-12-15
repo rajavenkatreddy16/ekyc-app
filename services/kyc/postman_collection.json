@@ -1,0 +1,23 @@
+{
+  "info": {
+    "_postman_id": "ekyc-poc",
+    "name": "eKYC Verification Service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Initiate",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fullName\": \"RAJA VENKAT REDDY LUCKY REDDY\",\n  \"mobileNumber\": \"7799215567\",\n  \"documentType\": \"AADHAAR\"\n}"
+        },
+        "url": { "raw": "http://localhost:8080/api/v1/verification/initiate", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api","v1","verification","initiate"] }
+      }
+    }
+  ]
+}
